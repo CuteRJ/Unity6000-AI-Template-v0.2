@@ -675,7 +675,7 @@ MonoBehaviour:
     AngularDampingMode: 0
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
-  FollowOffset: {x: 0, y: 8, z: -10}
+  FollowOffset: {x: 0, y: 5.82, z: -10}
 --- !u!114 &330493803
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -727,8 +727,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330493800}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.33100694, y: -1.4558455e-15, z: 1.0730946e-15, w: 0.9436284}
-  m_LocalPosition: {x: 0.31685, y: 9.665, z: -9.68315}
+  m_LocalRotation: {x: 0.2604995, y: 0.000000028773368, z: -0.00000000776349, w: 0.965474}
+  m_LocalPosition: {x: 0.31685, y: 7.485, z: -9.68315}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1529,8 +1529,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 961739749}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.33100697, y: -1.2308811e-15, z: 4.3176978e-16, w: 0.9436283}
-  m_LocalPosition: {x: 0.31685, y: 9.665, z: -9.68315}
+  m_LocalRotation: {x: 0.2604996, y: 0.000000028773373, z: -0.000000007763494, w: 0.965474}
+  m_LocalPosition: {x: 0.31685, y: 7.485, z: -9.68315}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1694,6 +1694,7 @@ GameObject:
   - component: {fileID: 1270542176}
   - component: {fileID: 1270542180}
   - component: {fileID: 1270542181}
+  - component: {fileID: 1270542182}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -1837,6 +1838,106 @@ MonoBehaviour:
   scoreText: {fileID: 913004254}
   winText: {fileID: 1842434114}
   targetScore: 4
+  "\u6536\u96C6\u97F3\u6548": {fileID: 8300000, guid: d5ed7f56a7c34fc41b7dfe732298927d, type: 3}
+  "Win\u97F3\u6548": {fileID: 8300000, guid: 172625057501b4042985222740778d9f, type: 3}
+  audioSource: {fileID: 1270542182}
+--- !u!82 &1270542182
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1270542175}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: ab3ce7c4b836f3c4c92cf878feecfd85, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 0.8
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1387448212
 GameObject:
   m_ObjectHideFlags: 0
