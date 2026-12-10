@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -53,6 +54,10 @@ public class AudioMgr : MonoBehaviour
         audioSource.Play();
     }
 
+    public void StopBGM()
+    {
+        audioSource.Stop();
+    }
     public void Play(AudioClip clip)
     {
         audioSource.PlayOneShot(clip);
